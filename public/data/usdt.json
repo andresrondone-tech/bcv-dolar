@@ -715,5 +715,16 @@
     "observedAt": "2026-12-11T11:29:57.949Z",
     "count": 10,
     "source": "Binance P2P · promedio de las medianas de compra y venta de hasta 10 anuncios de comerciantes que aceptan 100 USDT"
+  },
+  {
+    "date": "2026-12-12",
+    "mid": 1099.47575,
+    "buy": 1105.25,
+    "sell": 1093.7015000000001,
+    "amount": 110375,
+    "amountUSDT": 100,
+    "observedAt": "2026-12-12T08:08:29.963Z",
+    "count": 10,
+    "source": "Binance P2P · promedio de las medianas de compra y venta de hasta 10 anuncios de comerciantes que aceptan 100 USDT"
   }
 ]
