@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T08:08:29.963Z",
+  "fetchedAt": "2026-12-13T01:56:06.812Z",
   "date": "2026-12-12",
   "usd": {
     "value": 939.3233,
@@ -14,50 +14,50 @@
     "source": "d"
   },
   "usdt": {
-    "value": 1099.47575,
-    "buy": 1105.25,
-    "sell": 1093.7015000000001,
+    "value": 1097.5,
+    "buy": 1100,
+    "sell": 1095,
     "buySample": {
-      "value": 1105.25,
-      "min": 1103.2,
-      "max": 1106,
+      "value": 1100,
+      "min": 1098,
+      "max": 1101.05,
       "count": 10
     },
     "sellSample": {
-      "value": 1093.7015000000001,
-      "min": 1091.606,
-      "max": 1097.1,
+      "value": 1095,
+      "min": 1094.402,
+      "max": 1095.699,
       "count": 10
     },
     "count": 10,
-    "amount": 110375,
+    "amount": 109910,
     "amountUSDT": 100,
     "date": "2026-12-12",
-    "updatedAt": "2026-12-12T08:08:29.963Z",
+    "updatedAt": "2026-12-13T01:56:06.812Z",
     "source": "x",
     "fiat": "VES"
   },
   "cop": {
-    "value": 3458.25,
-    "buy": 3506.45,
-    "sell": 3410.05,
+    "value": 3463.1525,
+    "buy": 3484.635,
+    "sell": 3441.67,
     "buySample": {
-      "value": 3506.45,
-      "min": 3480,
-      "max": 3520.5,
+      "value": 3484.635,
+      "min": 3481.5,
+      "max": 3487,
       "count": 10
     },
     "sellSample": {
-      "value": 3410.05,
-      "min": 3403.3,
-      "max": 3450.98,
+      "value": 3441.67,
+      "min": 3441.01,
+      "max": 3459.13,
       "count": 10
     },
     "count": 10,
-    "amount": 348343,
+    "amount": 347993,
     "amountUSDT": 100,
     "date": "2026-12-12",
-    "updatedAt": "2026-12-12T08:08:29.963Z",
+    "updatedAt": "2026-12-13T01:56:06.812Z",
     "source": "x",
     "fiat": "COP"
   },
