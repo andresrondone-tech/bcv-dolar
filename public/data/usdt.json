@@ -938,12 +938,12 @@
   },
   {
     "date": "2027-01-01",
-    "mid": 1124.3875,
-    "buy": 1129,
-    "sell": 1119.775,
-    "amount": 112484,
+    "mid": 1124.55,
+    "buy": 1129.55,
+    "sell": 1119.55,
+    "amount": 112670,
     "amountUSDT": 100,
-    "observedAt": "2027-01-01T22:04:30.353Z",
+    "observedAt": "2027-01-02T02:36:49.755Z",
     "count": 10,
     "source": "Binance P2P · promedio de las medianas de compra y venta de hasta 10 anuncios de comerciantes que aceptan 100 USDT"
   }
